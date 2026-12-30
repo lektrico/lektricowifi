@@ -11,7 +11,7 @@ name = "lektricowifi"
 version = "0.2"
 description = "Communication with Lektrico's chargers"
 readme = "README.md"
-requires-python = ">=3.6"
+requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [
   { name = "Lektrico", email = "mihaela@civitronic.ro" }
@@ -22,7 +22,6 @@ classifiers = [
   "Operating System :: OS Independent"
 ]
 dependencies = [
-  "async_timeout >= 4.0.2",
   "httpx >= 0.27.0",
   "pydantic >= 1.10.17"
 ]
