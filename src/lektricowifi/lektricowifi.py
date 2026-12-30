@@ -13,7 +13,6 @@ from enum import IntEnum
 from .exceptions import DeviceConnectionError, DeviceError
 from .models import InfoForCharger, InfoForM2W, Settings
 
-from async_timeout import timeout
 from builtins import str
 
 
@@ -359,7 +358,7 @@ class Device:
             self._close_session = True
 
         try:
-            async with timeout(self.request_timeout):
+            async with asyncio.timeout(self.request_timeout):
                 response = await self.asyncClient.request(
                     method,
                     url,
